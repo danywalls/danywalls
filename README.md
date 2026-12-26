@@ -1,6 +1,6 @@
 ## Dany Paredes
 
-**Angular GDE • Software Engineer • Progress Champion
+**Angular GDE • Software Engineer • Progress Champion**
 
 ---
 
@@ -11,14 +11,26 @@ I am a Software Engineer, Google Developer Expert (GDE) in Angular, and Progress
 Right now, I'm a Full-Stack Engineer in healthcare, working with .NET and Angular. I'm also spending a lot of time diving into Agent Observability.
 
 - 🏆 **Google Developer Expert (GDE)** in Angular (2022 - 2026)
-- 🚀 **Progress Champion** (2024-2026)
+- 🚀 **Progress Champion** (2024 - 2026)
 
-Ok, I love sharing and learning with the community through content and tech talks:
+I love sharing and learning with the community through content and tech talks:
 
 - 🌐 **[Personal Blog](https://danywalls.com)**: Frontend, Cloud, AI, and CyberSecurity.
+- 📖 **[AI Agent Observability (Book)](https://danywalls.com/book)**: Practical guide to observing and evaluating AI agents.
 - 💾 **[Google Dev Library](https://devlibrary.withgoogle.com/authors/danywalls)**: Curated open-source projects recognized by Google.
 - 💻 **[Telerik Author](https://www.telerik.com/blogs/author/dany-paredes)**: Advanced Angular and Performance guides.
 - 🚀 **[Dev.to Community](https://dev.to/danywalls)**: Sharing technical insights globally.
+
+---
+
+### ⭐ Featured Projects & Labs
+
+- **[ai-agent-observability-code](https://github.com/danywalls/ai-agent-observability-code)** — Companion TypeScript code for the book *AI Agent Observability*.
+- **[dynamic-forms](https://github.com/danywalls/dynamic-forms)** — Dynamic forms architecture in Angular and TypeScript.
+- **[unsplashx](https://github.com/danywalls/unsplashx)** — Unsplash MCP Server to find and insert real photography into your projects.
+- **[agentic-harness-oss](https://github.com/danywalls/agentic-harness-oss)** — Open-source agentic delivery engine.
+- **[kendo-angular-copilotkit-toolcalls](https://github.com/danywalls/kendo-angular-copilotkit-toolcalls)** — Angular 22 Return & Refund Desk using CopilotKit, Genkit, and Kendo Conversational UI.
+- **[genkit-agent-evals-demo](https://github.com/danywalls/genkit-agent-evals-demo)** — Testing and evaluating AI agents with TypeScript and Genkit.
 
 ---
 
